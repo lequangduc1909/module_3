@@ -1,0 +1,114 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+}
+
+
+#header {
+  display: flex;
+  background: #333;
+  color: white;
+  height: 50px;
+}
+
+.logo {
+  width: 80px;
+  background: #444;
+  text-align: center;
+  line-height: 50px;
+  font-weight: bold;
+}
+
+.menu {
+  flex: 1;
+  display: flex;
+}
+
+.menu a {
+  color: white;
+  text-decoration: none;
+  padding: 15px 20px;
+}
+
+.menu a:hover,
+.menu .active {
+  background: black;
+}
+
+.login {
+  width: 100px;
+  text-align: center;
+  line-height: 50px;
+}
+
+
+#main {
+  display: flex;
+  min-height: 500px;
+}
+
+
+#left {
+  width: 16%;
+  background: #f1f1f1;
+  text-align: center;
+  padding-top: 20px;
+}
+
+#left a {
+  display: block;
+  color: blue;
+  text-decoration: none;
+  margin: 15px;
+}
+
+#content {
+  width: 64%;
+  padding: 20px;
+}
+
+#content h1 {
+  margin-bottom: 20px;
+}
+
+#content h2 {
+  margin-top: 20px;
+  margin-bottom: 10px;
+}
+
+#content p {
+  margin: 10px 0;
+  line-height: 1.6;
+}
+
+#right {
+  width: 20%;
+  background: #f1f1f1;
+  padding-top: 20px;
+}
+
+.ads {
+  width: 80%;
+  height: 80px;
+  margin: 20px auto;
+  border: 1px solid #ccc;
+  background: white;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+
+#footer {
+  background: #555;
+  color: white;
+  text-align: center;
+  line-height: 60px;
+  height: 60px;
+}

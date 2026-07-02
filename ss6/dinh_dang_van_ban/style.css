@@ -1,0 +1,32 @@
+#tieude {
+  font-size: 35px;
+  font-weight: 800;
+  border-bottom:1px solid gray;
+  padding-bottom: 8px;
+  margin-bottom:10px;
+}
+
+#chuthich {
+    margin-top:0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.bold{
+    font-weight: bold;
+}
+
+#bandao{
+color: rgb(0, 110, 255);
+}
+
+.blue{
+    color: blue;
+}
+
+#paragraph{
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: justify;
+    
+}
+
+
